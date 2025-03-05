@@ -1,0 +1,1 @@
+# ai-powered-self-checkout-and-cost-calculator
